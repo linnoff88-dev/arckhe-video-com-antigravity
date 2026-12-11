@@ -6,7 +6,7 @@ Kit "Do assunto ao vídeo com o Google Antigravity 2.0": 5 prompts em PT, modelo
 - Mudou um script ou um exemplo: regenere `exemplos/saidas.txt` (comando na seção "Manutenção" do README).
 - **Regra dura:** nós não temos o Antigravity instalado e não testamos o app. Nada no kit, no README ou no guia diz ou insinua o contrário. O que o app faz vem da documentação oficial (https://antigravity.google/docs). O que só aparece no vídeo de referência entra como "relato". Não citar o criador da referência, o canal nem a comunidade dele.
 - Plano: Neon, Carbon, Orchestrator, Claude e `/swarm` são do Pro e do Ultra; no grátis há o Hydrogen (`CUIDADOS.md` §1). Nunca escrever "tudo grátis".
-- Guia em `guia/` (PT) + `guia/en/` + `guia/es/`; tradução pelo `inema-traduz`. Commits como `inematds <inematds@gmail.com>`.
+- Guia em `guia/` (PT) + `guia/en/` + `guia/es/`; tradução pelo `arckhe-traduz`. Commits como `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 ## Self-learning
 

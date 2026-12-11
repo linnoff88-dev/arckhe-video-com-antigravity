@@ -1,6 +1,6 @@
 # Going from topic to video with Google Antigravity 2.0
 
-[![From topic to video with Antigravity](guia/assets/banner-en.jpg)](https://inematds.github.io/video-com-antigravity/guia/en/)
+[![From topic to video with Antigravity](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-com-antigravity/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,7 +18,7 @@ and 4 checkers that run on your computer and catch the most common mistakes befo
 
 ## 📖 Usage guide
 
-Full guide (landing + step by step): **https://inematds.github.io/video-com-antigravity/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-video-com-antigravity/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=FGEhgBlD1Hk (for beginners)
 🎬 Video: https://www.youtube.com/watch?v=5CxE1HL8L00 (what the demo showed)
@@ -83,8 +83,8 @@ python3 -m unittest discover -s tests -t .
 - Official Google Antigravity documentation: [models and Orchestrator](https://antigravity.google/docs/models),
   [plans](https://antigravity.google/docs/plans), [`/browser`](https://antigravity.google/docs/commands/browser),
   [`/swarm`](https://antigravity.google/docs/swarm), [getting started](https://antigravity.google/docs/getting-started).
-- 5-step flow inspired by a public video demonstration (December 2026); prompts rewritten in Portuguese by INEMA.
+- 5-step flow inspired by a public video demonstration (December 2026); prompts rewritten in Portuguese by ARCKHÉ AI.
 
 ## License
 
-MIT. Free kit from [INEMA.CLUB](https://inema.club).
+MIT. Free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-video-com-antigravity).

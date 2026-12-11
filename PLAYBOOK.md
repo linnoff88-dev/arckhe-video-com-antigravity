@@ -1,7 +1,7 @@
 # Playbook — montar o kit "do assunto ao vídeo" a partir de uma pasta vazia
 
 Este é o manual de construção do kit. O [README](README.md) mostra como usar o kit pronto; aqui você monta o kit do
-zero, arquivo por arquivo, e confere cada passo. O [guia](https://inematds.github.io/video-com-antigravity/guia/)
+zero, arquivo por arquivo, e confere cada passo. O [guia](https://linnoff88-dev.github.io/arckhe-video-com-antigravity/guia/)
 explica a ideia sem comando nenhum.
 
 ## 1. O que você vai construir
@@ -115,7 +115,7 @@ Os scripts têm de 90 a 170 linhas cada e estão no repositório. Nos passos 4 a
 ```bash
 mkdir -p meu-kit/prompts meu-kit/modelos meu-kit/exemplos meu-kit/tests && cd meu-kit
 git init -q   # opcional: sem git, ignore o erro desta linha
-RAW=https://raw.githubusercontent.com/inematds/video-com-antigravity/main
+RAW=https://raw.githubusercontent.com/linnoff88-dev/arckhe-video-com-antigravity/main
 baixar() { curl -fsSL "$RAW/$1" -o "$1"; }
 ```
 
